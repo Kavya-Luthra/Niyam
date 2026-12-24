@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIYAM — Official Merch, Vinyl &amp; Music Store</title>
+  <meta
+    name="description"
+    content="Official store for Niyam (@niyamszn) — Music x Lifestyle x Culture. Heavyweight apparel, limited vinyl pressings, tour editions, and Spotify catalog."
+  />
+  <meta property="og:title" content="NIYAM — Official Merch &amp; Music Store" />
+  <meta property="og:description" content="Limited drops, vinyl pressings, and live culture from Niyam." />
+  <meta property="og:image" content="assets/hero-stage.jpg" />
+  <meta name="theme-color" content="#0A1519" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ultra-Clean Minimal Header (NO moving announcement line!) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="header-left">
+        <button class="icon-btn mobile-only" id="mobileMenuBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="3" y1="8" x2="21" y2="8"></line>
+            <line x1="3" y1="16" x2="15" y2="16"></line>
+          </svg>
+        </button>
+        <a href="#top" class="wordmark" aria-label="NIYAM Home">NIYAM</a>
+      </div>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#featured-object">Archive</a>
+        <a href="#music">Music</a>
+        <a href="#visuals">Visuals</a>
+        <a href="#live">Live</a>
+      </nav>
+
+      <div class="header-right">
+        <button class="currency-btn" id="currencyToggle" aria-label="Toggle currency">
+          <span id="currencyLabel">INR</span>
+        </button>
+        <button class="icon-btn" id="searchOpenBtn" aria-label="Search store (Ctrl+K)" title="Search (Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
+        <button class="icon-btn" id="ordersOpenBtn" aria-label="Orders and saved items" title="Orders & Saved">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="saved-dot hidden" id="wishlistDot"></span>
+        </button>
+        <button class="icon-btn bag-trigger" id="bagOpenBtn" aria-label="Open shopping bag">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="wordmark">NIYAM</span>
+      <button class="icon-btn" id="mobileNavClose" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="mobile-nav-list">
+      <a href="#shop">Shop Collection</a>
+      <a href="#featured-object">Featured Edition</a>
+      <a href="#music">Music &amp; Spotify</a>
+      <a href="#visuals">Visuals</a>
+      <a href="#live">Live Dates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a id="mobileSpotifyLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Spotify Artist Profile ↗</a>
+      <a id="mobileIgLink" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-full">Instagram @niyamszn ↗</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- =================================================================
+         HERO — Full-bleed split-edge editorial frame (inspired by Image 1 & 2)
+         ================================================================= -->
+    <section class="hero" aria-label="Niyam featured release">
+      <div class="hero-media">
+        <img src="assets/hero-stage.jpg" alt="Niyam live on stage" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-flank-row">
+          <div class="hero-flank hero-flank-left">
+            <span class="micro-label">( season 01 · official store )</span>
+            <p class="flank-statement">
+              OBJECTS FOR<br />
+              EVERYDAY<br />
+              LISTENING
+            </p>
+          </div>
+
+          <div class="hero-flank hero-flank-right">
+            <a href="#shop" class="flank-cta">
+              EXPLORE THE<br />
+              COLLECTION <span class="arrow">↗</span>
+            </a>
+            <a
+              href="https://open.spotify.com/artist/5gSTgaslwP1tp7SO8cHBYL?si=9qoLLpgdTy-dq4qvNkFnxA&utm_source=copy-link&sci=spotify%3Acard-config%3A4qeqQ2Zdhd7YWgq66ODGLY"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="micro-link"
+            >
+              Stream on Spotify ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <h1 class="hero-serif-headline">Sound you deserve to wear.</h1>
+          <div class="hero-stats">
+            <div>
+              <span class="stat-val">3.1M</span>
+              <span class="stat-lbl">Monthly listeners</span>
+            </div>
+            <div>
+              <span class="stat-val">16.6M</span>
+              <span class="stat-lbl">Tum Se Tum Tak</span>
+            </div>
+            <div>
+              <span class="stat-val">77.4K</span>
+              <span class="stat-lbl">@niyamszn</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CURATED COLLECTION STRIP — Clean card fan + quick search pills
+         ================================================================= -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="micro-label">( 01 / storefront )</span>
+            <h2 class="section-serif-title">Selected Releases</h2>
+          </div>
+          <p class="section-side-note">
+            Small-batch heavyweight garments, numbered vinyl pressings, and live edition gear shipped worldwide from New Delhi.
+          </p>
+        </div>
+
+        <!-- Clean Pill Category Bar + Smart Controls -->
+        <div class="shop-toolbar">
+          <div class="pill-group" role="tablist" aria-label="Product categories">
+            <button class="pill-tab active" data-category="all" role="tab" aria-selected="true">All</button>
+            <button class="pill-tab" data-category="apparel" role="tab" aria-selected="false">Apparel</button>
+            <button class="pill-tab" data-category="music" role="tab" aria-selected="false">Vinyl &amp; Music</button>
+            <button class="pill-tab" data-category="tour" role="tab" aria-selected="false">Tour</button>
+            <button class="pill-tab" data-category="accessories" role="tab" aria-selected="false">Accessories</button>
+          </div>
+
+          <div class="toolbar-right">
+            <select id="collectionFilter" class="minimal-select" aria-label="Collection filter">
+              <option value="all">Collection: All</option>
+              <option value="Tum Se Tum Tak">Tum Se Tum Tak</option>
+              <option value="Iraada">Iraada</option>
+              <option value="Tour Edition">Tour Edition</option>
+              <option value="Core Archive">Core Archive</option>
+            </select>
+            <select id="sortFilter" class="minimal-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="limited">Limited Stock</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Minimal Modern Product Grid -->
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SPOTLIGHT OBJECT — Direct architectural split inspired by Image 1 & 2
+         ================================================================= -->
+    <section class="section spotlight-section" id="featured-object">
+      <div class="container">
+        <div class="spotlight-grid">
+          <div class="spotlight-gallery">
+            <div class="spotlight-thumbs" id="spotlightThumbs">
+              <button type="button" class="spot-thumb active" data-spot-img="assets/vinyl-amber.jpg">
+                <img src="assets/vinyl-amber.jpg" alt="Vinyl pressing view" />
+              </button>
+              <button type="button" class="spot-thumb" data-spot-img="assets/collector-box.jpg">
+                <img src="assets/collector-box.jpg" alt="Collector box view" />
+              </button>
+              <button type="button" class="spot-thumb" data-spot-img="assets/archway-dusk.jpg">
+                <img src="assets/archway-dusk.jpg" alt="Editorial atmosphere" />
+              </button>
+            </div>
+            <div class="spotlight-main-frame">
+              <img id="spotlightMainImg" src="assets/vinyl-amber.jpg" alt="Singles Vol. 1 12-inch Vinyl LP" />
+            </div>
+          </div>
+
+          <div class="spotlight-detail">
+            <div class="spotlight-top-meta">
+              <span class="micro-label">( archive / vinyl )</span>
+              <button type="button" class="icon-btn" data-wishlist="niyam-anthology-vinyl" aria-label="Save Vinyl LP">
+                ♡
+              </button>
+            </div>
+
+            <h2 class="spotlight-title">Singles Vol. 1 —<br />12&quot; Vinyl LP</h2>
+            <p class="spotlight-price" id="spotlightPrice">₹2,499</p>
+
+            <div class="swatch-line">
+              <span class="swatch-chip active" style="background:#b9884b" title="Amber Swirl"></span>
+              <span class="swatch-chip" style="background:#202a2e" title="Obsidian Gatefold"></span>
+              <span class="micro-label muted" style="margin-left:0.5rem;">500 numbered copies</span>
+            </div>
+
+            <p class="spotlight-copy">
+              A physical anthology bringing together all seven defining singles — Tum Se Tum Tak, Afsana, Iraada, zikr, Behisaab, Kami, and Kya Karu — pressed on 180g heavyweight vinyl inside a foil-stamped matte gatefold with a 16-page lyric book.
+            </p>
+
+            <!-- Sharp Minimal Accordions (matches Image 1 & 2) -->
+            <div class="accordion-group">
+              <details open>
+                <summary><span>Details</span><span class="acc-icon">+</span></summary>
+                <p>First audiophile pressing mastered for warm dynamic range. Includes instant digital liner notes and individually numbered archive certificate.</p>
+              </details>
+              <details>
+                <summary><span>Specifications</span><span class="acc-icon">+</span></summary>
+                <p>180g 12-inch vinyl · 33⅓ RPM · Matte obsidian 350 GSM gatefold sleeve · 16-page bilingual studio photography &amp; lyric zine.</p>
+              </details>
+              <details>
+                <summary><span>Shipping &amp; Returns</span><span class="acc-icon">+</span></summary>
+                <p>Packed in double-walled reinforced mailers. Dispatches from New Delhi within 48 hours. Insured delivery across India &amp; worldwide.</p>
+              </details>
+            </div>
+
+            <div class="spotlight-buy-bar">
+              <div class="flat-qty">
+                <button type="button" id="spotQtyMinus" aria-label="Decrease quantity">−</button>
+                <span id="spotQtyVal">1</span>
+                <button type="button" id="spotQtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-flex" id="spotAddBtn">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         MUSIC & SPOTIFY — Interactive Discography + Embedded Web Player
+         ================================================================= -->
+    <section class="section music-section" id="music">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="micro-label">( 02 / discography )</span>
+            <h2 class="section-serif-title">Stream Niyam</h2>
+          </div>
+          <a
+            href="https://open.spotify.com/artist/5gSTgaslwP1tp7SO8cHBYL?si=9qoLLpgdTy-dq4qvNkFnxA&utm_source=copy-link&sci=spotify%3Acard-config%3A4qeqQ2Zdhd7YWgq66ODGLY"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Open Artist Profile on Spotify ↗
+          </a>
+        </div>
+
+        <div class="music-layout">
+          <div class="track-list" id="trackList" aria-label="Niyam discography"></div>
+
+          <div class="player-panel">
+            <div class="player-head">
+              <img id="activeTrackCover" src="assets/archway-dusk.jpg" alt="Active track cover" class="player-cover" />
+              <div>
+                <span class="micro-label" id="activeTrackType">Latest Single</span>
+                <h3 class="player-title" id="activeTrackTitle">Tum Se Tum Tak</h3>
+                <p class="player-stats" id="activeTrackStats">16.6M streams · 2:37 · 2026</p>
+              </div>
+            </div>
+
+            <div class="spotify-frame-wrap">
+              <iframe
+                id="spotifyEmbedFrame"
+                title="Niyam Spotify Player"
+                src="https://open.spotify.com/embed/track/4uAQEXmgvtEDKQgeyYrlUd?utm_source=generator&theme=0"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <div class="player-actions">
+              <a
+                id="activeTrackSpotifyUrl"
+                href="https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Play on Spotify ↗
+              </a>
+              <button type="button" class="btn btn-outline" data-quickview="niyam-anthology-vinyl">
+                View Vinyl Pressing
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         INSTAGRAM EMBEDS (@niyamszn) — Real Posts & Reels with Filter Pills
+         ================================================================= -->
+    <section class="section visuals-section" id="visuals">
+      <div class="container">
+        <div class="section-header-split ig-section-head">
+          <div>
+            <span class="micro-label">( 03 / instagram )</span>
+            <h2 class="section-serif-title">
+              <a
+                href="https://www.instagram.com/niyamszn?cnvx=ejkzcTI1cGFqNnI0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ig-handle-link"
+              >@niyamszn <span aria-hidden="true">↗</span></a>
+            </h2>
+          </div>
+
+          <div class="pill-group" role="tablist" aria-label="Filter Instagram posts and reels">
+            <button type="button" class="pill-tab active" data-ig-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="pill-tab" data-ig-filter="post" role="tab" aria-selected="false">Posts</button>
+            <button type="button" class="pill-tab" data-ig-filter="reel" role="tab" aria-selected="false">Reels</button>
+          </div>
+        </div>
+
+        <div class="ig-grid" id="visualsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         LIVE & TOUR DATES
+         ================================================================= -->
+    <section class="section live-section" id="live">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="micro-label">( 04 / live dates )</span>
+            <h2 class="section-serif-title">On Stage</h2>
+          </div>
+          <p class="section-side-note">
+            Upcoming club shows and city waitlists. RSVP for early ticket alerts and exclusive venue merch codes.
+          </p>
+        </div>
+
+        <div class="spec-rows" id="tourTable"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CULTURE / ABOUT + NEWSLETTER
+         ================================================================= -->
+    <section class="section culture-section" id="contact">
+      <div class="container culture-grid">
+        <div class="culture-media">
+          <img src="assets/live-bw.jpg" alt="Niyam live monochrome session" />
+          <div class="media-caption">
+            <span>FIG. 01 — NEW DELHI</span>
+            <span>JEY KHAMARI &amp; KINSHU KAMLESH</span>
+          </div>
+        </div>
+
+        <div class="culture-copy">
+          <span class="micro-label">( 05 / culture )</span>
+          <h2 class="section-serif-title">Music x Lifestyle x Culture.</h2>
+          <p class="culture-quote">
+            “We are here to build, cultivate, and elevate India’s band culture — telling your stories through our songs.”
+          </p>
+          <p class="culture-body">
+            Every NIYAM release is treated like a permanent artifact. Clean silhouettes, heavyweight fabrics, numbered physical records, and encrypted checkout built for listeners in Pune, New Delhi, Mumbai, Bengaluru, and worldwide.
+          </p>
+
+          <div class="newsletter-box">
+            <span class="micro-label">Inner Circle · Unlock 10% off (NIYAMSZN10)</span>
+            <form id="newsletterForm" class="newsletter-inline" novalidate>
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" placeholder="Enter your email" required autocomplete="email" />
+              <button type="submit" class="btn btn-primary">Subscribe ↗</button>
+            </form>
+            <p class="micro-label accent-text" id="newsletterMsg" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="wordmark">NIYAM</span>
+        <p class="footer-note">Official merch storefront &amp; music archive. New Delhi, India.</p>
+      </div>
+
+      <div class="footer-links">
+        <span class="micro-label">Store</span>
+        <a href="#shop" data-footer-cat="all">All Drops</a>
+        <a href="#shop" data-footer-cat="apparel">Apparel</a>
+        <a href="#shop" data-footer-cat="music">Vinyl &amp; Music</a>
+        <a href="#shop" data-footer-cat="tour">Tour Editions</a>
+      </div>
+
+      <div class="footer-links">
+        <span class="micro-label">Client Care</span>
+        <button type="button" class="text-link-btn" id="footerTrackBtn">Track My Order</button>
+        <a href="#featured-object">Shipping &amp; Returns</a>
+        <a href="mailto:store@niyamszn.com">store@niyamszn.com</a>
+      </div>
+
+      <div class="footer-links">
+        <span class="micro-label">Channels &amp; Payments</span>
+        <a href="https://open.spotify.com/artist/5gSTgaslwP1tp7SO8cHBYL?si=9qoLLpgdTy-dq4qvNkFnxA&utm_source=copy-link&sci=spotify%3Acard-config%3A4qeqQ2Zdhd7YWgq66ODGLY" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+        <a href="https://www.instagram.com/niyamszn?cnvx=ejkzcTI1cGFqNnI0" target="_blank" rel="noopener noreferrer">Instagram @niyamszn ↗</a>
+        <div class="pay-tags">
+          <span>UPI</span>
+          <span>Cards</span>
+          <span>Razorpay</span>
+          <span>Stripe</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026–2027 NIYAM. All rights reserved.</span>
+      <span class="micro-label" id="gatewayStatusPill">Checking gateway…</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar (inspired by Image 3) -->
+  <nav class="mobile-bottom-nav" aria-label="Quick navigation">
+    <a href="#top" class="mnav-item active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </a>
+    <button type="button" class="mnav-item" id="mnavSearchBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+      <span>Search</span>
+    </button>
+    <button type="button" class="mnav-item mnav-center" id="mnavBagBtn" aria-label="Open bag">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+      <span class="mnav-count" id="mnavBagCount">0</span>
+    </button>
+    <button type="button" class="mnav-item" id="mnavSavedBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      <span>Saved</span>
+    </button>
+    <button type="button" class="mnav-item" id="mnavOrdersBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 14.5-4 16 0"/></svg>
+      <span>Orders</span>
+    </button>
+  </nav>
+
+  <!-- ======================== OVERLAYS, DRAWERS & MODALS ======================== -->
+
+  <div class="backdrop" id="globalBackdrop" aria-hidden="true"></div>
+
+  <!-- Modern Search Modal with Smart Suggestion Chips (inspired by Image 3) -->
+  <div class="modal search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Search store">
+    <div class="search-head">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+      </svg>
+      <input type="search" id="searchInput" placeholder="Search hoodies, vinyl, Tum Se Tum Tak, tour gear..." autocomplete="off" />
+      <button type="button" class="micro-label" id="searchCloseBtn">ESC</button>
+    </div>
+    <div class="search-chips" id="searchChips"></div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- Product Detail Quick-View Modal (clean flat layout matching Image 1 & 2) -->
+  <div class="modal quickview-modal" id="quickviewModal" role="dialog" aria-modal="true" aria-label="Product details">
+    <button type="button" class="modal-close" id="quickviewClose" aria-label="Close">✕</button>
+    <div class="quickview-body" id="quickviewBody"></div>
+  </div>
+
+  <!-- Slide-Over Bag Drawer -->
+  <aside class="drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+    <div class="drawer-head">
+      <div>
+        <h3 class="drawer-serif">Bag</h3>
+        <span class="micro-label muted" id="bagSubtotalMeta">0 items</span>
+      </div>
+      <button type="button" class="icon-btn" id="bagCloseBtn" aria-label="Close bag">✕</button>
+    </div>
+
+    <div class="ship-bar">
+      <p id="shippingProgressText" class="micro-label"></p>
+      <div class="ship-track"><div class="ship-fill" id="shippingProgressFill"></div></div>
+    </div>
+
+    <div class="bag-items" id="bagItems"></div>
+
+    <div class="bag-footer">
+      <form class="promo-form" id="promoForm">
+        <input type="text" id="promoInput" placeholder="Promo code (NIYAMSZN10)" aria-label="Promo code" />
+        <button type="submit" class="btn btn-outline">Apply</button>
+      </form>
+      <p class="micro-label accent-text" id="promoMsg"></p>
+
+      <div class="bag-summary" id="bagSummaryRows"></div>
+
+      <button type="button" class="btn btn-primary btn-full" id="checkoutOpenBtn">
+        Proceed to Checkout →
+      </button>
+      <p class="micro-label muted center-text" style="margin-top:0.65rem;">
+        Encrypted server-verified pricing · Razorpay &amp; Stripe
+      </p>
+    </div>
+  </aside>
+
+  <!-- Secure Multi-Step Checkout Modal -->
+  <div class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Secure checkout">
+    <div class="checkout-head">
+      <div>
+        <span class="micro-label accent-text" id="checkoutGatewayBanner">Secure Checkout</span>
+        <h3 class="drawer-serif">Complete Order</h3>
+      </div>
+      <button type="button" class="icon-btn" id="checkoutCloseBtn" aria-label="Close checkout">✕</button>
+    </div>
+
+    <div class="checkout-steps">
+      <span class="step-tag active" data-step-ind="1">01 Shipping</span>
+      <span class="step-tag" data-step-ind="2">02 Payment</span>
+      <span class="step-tag" data-step-ind="3">03 Confirmed</span>
+    </div>
+
+    <div class="checkout-body">
+      <form id="checkoutShippingForm" data-step-view="1">
+        <div class="grid-2">
+          <div class="field">
+            <label for="coName">Full Name *</label>
+            <input type="text" id="coName" required placeholder="Aarav Mehta" />
+          </div>
+          <div class="field">
+            <label for="coEmail">Email Address *</label>
+            <input type="email" id="coEmail" required placeholder="aarav@example.com" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="coPhone">Phone (SMS / UPI)</label>
+            <input type="tel" id="coPhone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="field">
+            <label for="coCountry">Country *</label>
+            <select id="coCountry" required>
+              <option value="India">India</option>
+              <option value="United States">United States</option>
+              <option value="United Kingdom">United Kingdom</option>
+              <option value="Canada">Canada</option>
+              <option value="UAE">UAE</option>
+              <option value="Australia">Australia</option>
+              <option value="Singapore">Singapore</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="coAddress1">Street Address *</label>
+          <input type="text" id="coAddress1" required placeholder="Flat / House No., Street" />
+        </div>
+
+        <div class="field">
+          <label for="coAddress2">Apartment / Landmark (optional)</label>
+          <input type="text" id="coAddress2" placeholder="Optional" />
+        </div>
+
+        <div class="grid-3">
+          <div class="field">
+            <label for="coCity">City *</label>
+            <input type="text" id="coCity" required placeholder="New Delhi" />
+          </div>
+          <div class="field">
+            <label for="coState">State *</label>
+            <input type="text" id="coState" required placeholder="Delhi" />
+          </div>
+          <div class="field">
+            <label for="coPostal">PIN / ZIP *</label>
+            <input type="text" id="coPostal" required placeholder="110001" />
+          </div>
+        </div>
+
+        <div class="ship-methods">
+          <label class="option-row">
+            <input type="radio" name="shippingMethod" value="standard" checked />
+            <div>
+              <strong>Standard Insured Courier</strong>
+              <span>4–6 business days</span>
+            </div>
+            <span class="mono" id="stdShipPrice">₹149</span>
+          </label>
+          <label class="option-row">
+            <input type="radio" name="shippingMethod" value="express" />
+            <div>
+              <strong>Express Priority Air</strong>
+              <span>2–3 business days</span>
+            </div>
+            <span class="mono" id="expShipPrice">₹299</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Continue to Payment →</button>
+      </form>
+
+      <div class="hidden" data-step-view="2">
+        <div class="recap-box" id="checkoutOrderRecap"></div>
+        <div id="paymentOptionsWrap"></div>
+        <p class="checkout-error hidden" id="checkoutError"></p>
+        <div class="checkout-actions">
+          <button type="button" class="btn btn-ghost" id="checkoutBackBtn">← Back</button>
+          <button type="button" class="btn btn-primary" id="payNowBtn">Pay Securely</button>
+        </div>
+      </div>
+
+      <div class="hidden" data-step-view="3" id="checkoutSuccessStep"></div>
+    </div>
+  </div>
+
+  <!-- Orders & Wishlist Drawer -->
+  <aside class="drawer" id="ordersDrawer" role="dialog" aria-modal="true" aria-label="Orders and saved">
+    <div class="drawer-head">
+      <h3 class="drawer-serif">Account</h3>
+      <button type="button" class="icon-btn" id="ordersCloseBtn" aria-label="Close">✕</button>
+    </div>
+
+    <div class="drawer-tabs">
+      <button type="button" class="pill-tab active" data-orders-tab="track">Track Order</button>
+      <button type="button" class="pill-tab" data-orders-tab="wishlist">Saved (<span id="wishlistCount">0</span>)</button>
+    </div>
+
+    <div class="drawer-panel" id="ordersTrackPanel">
+      <form id="orderLookupForm" class="stack-form">
+        <div class="field">
+          <label for="lookupCode">Order Code</label>
+          <input type="text" id="lookupCode" placeholder="NYM-261224-XXXXXX" required />
+        </div>
+        <div class="field">
+          <label for="lookupEmail">Order Email</label>
+          <input type="email" id="lookupEmail" placeholder="you@example.com" required />
+        </div>
+        <button type="submit" class="btn btn-outline btn-full">Check Status</button>
+      </form>
+      <div id="lookupResult"></div>
+      <div id="recentOrdersWrap" style="margin-top:1.5rem;"></div>
+    </div>
+
+    <div class="drawer-panel hidden" id="ordersWishlistPanel">
+      <div id="wishlistItems"></div>
+    </div>
+  </aside>
+
+  <!-- Visual Lightbox Modal -->
+  <div class="modal lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Visual preview">
+    <button type="button" class="modal-close" id="lightboxClose" aria-label="Close">✕</button>
+    <div id="lightboxBody"></div>
+  </div>
+
+  <!-- Tour RSVP Modal -->
+  <div class="modal rsvp-modal" id="rsvpModal" role="dialog" aria-modal="true" aria-label="Show RSVP">
+    <button type="button" class="modal-close" id="rsvpClose" aria-label="Close">✕</button>
+    <div class="rsvp-inner">
+      <span class="micro-label accent-text">Early Access</span>
+      <h3 class="drawer-serif" id="rsvpShowTitle">Shela, Gujarat — Club O7</h3>
+      <p class="micro-label muted" id="rsvpShowMeta">FEB 06 · SAT 4:00 PM IST</p>
+      <form id="rsvpForm" class="stack-form" style="margin-top:1.25rem;">
+        <input type="hidden" id="rsvpShowId" />
+        <input type="hidden" id="rsvpShowCity" />
+        <div class="field">
+          <label for="rsvpEmail">Email address</label>
+          <input type="email" id="rsvpEmail" required placeholder="you@example.com" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Reserve Alert →</button>
+      </form>
+      <p class="micro-label accent-text" id="rsvpMsg" style="margin-top:0.85rem;"></p>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
